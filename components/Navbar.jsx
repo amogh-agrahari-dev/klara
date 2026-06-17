@@ -29,7 +29,7 @@ export default function Navbar() {
                             <span className='text-white hover:text-amber-600 w-full flex items-center gap-2'><AddTask fontSize='6' />  Reminders</span>
                         </Link>
                         <Link href={`/calendar`}>
-                            <span className='text-white hover:text-amber-600 w-full flex items-center gap-2'><CalendarToday fontSize='5' /> Calendar</span>
+                            <span className='text-white hover:text-amber-600 w-full flex items-center gap-2'><CalendarToday fontSize='5' /> Calender</span>
                         </Link>
                         <Link href={`/finance/tracker`}>
                             <span className='text-white hover:text-amber-600 w-full flex items-center gap-2'><CurrencyExchange fontSize='5' /> Finance Tracker</span>
