@@ -9,6 +9,9 @@ const FILE_TYPES = {
   doc: { label: 'Doc', color: 'emerald', icon: '\u{1F4DD}', ext: ['.doc', '.docx', '.txt', '.md'] },
   other: { label: 'Other', color: 'slate', icon: '\u{1F4E6}', ext: [] },
 }
+const MAN_CITY = {
+
+}
 
 const COLOR_MAP = {
   rose: { text: 'text-rose-400', border: 'border-rose-500/25', badge: 'bg-rose-500/10', bar: 'bg-rose-500', glow: 'shadow-[0_0_8px_2px_rgba(244,63,94,0.2)]' },
